@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(180deg, #1c1c1c, #2c2c2c);
+  color: #f0f0f0;
+  direction: ltr;
+}
+
+h1 {
+  color: #ffd700;
+  font-size: 32px;
+  margin-top: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.filters button {
+  margin: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background: #444;
+  color: #ffd700;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.filters button:hover {
+  background: #ffd700;
+  color: #000;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 90%;
+  background: #2c2c2c;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+th, td {
+  border: 1px solid #555;
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background: #333;
+  color: #ffd700;
+  text-transform: uppercase;
+}
+
+/* Celebration for Top 10 */
+tr:nth-child(-n+10) td {
+  animation: glow 2s infinite alternate;
+  font-weight: bold;
+  color: #fff;
+}
+
+@keyframes glow {
+  from { background-color: #444; }
+  to { background-color: #666; }
+}
+
+input {
+  padding: 8px;
+  width: 300px;
+  margin-top: 10px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: #111;
+  color: #ffd700;
+}

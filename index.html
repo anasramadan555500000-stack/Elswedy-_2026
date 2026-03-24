@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>ترتيب الطلبة - El-Sewedy Juniors 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>ترتيب الطلبة – El-Sewedy Juniors 2026</h1>
+  <p>احتفال بالنجاح، وإلهام للوحدة.</p>
+
+  <!-- شريط البحث -->
+  <input type="text" id="search" placeholder="ابحث بالاسم أو الكود..." onkeyup="searchStudent()">
+
+  <!-- أزرار الفلترة -->
+  <div class="filters">
+    <button onclick="filterByClass('Junior (1)')">الصف J1</button>
+    <button onclick="filterByClass('Junior (2)')">الصف J2</button>
+    <button onclick="filterByClass('Junior (3)')">الصف J3</button>
+    <button onclick="filterByClass('Junior (4)')">الصف J4</button>
+    <button onclick="filterByClass('all')">الكل</button>
+  </div>
+
+  <!-- الجدول -->
+  <table id="rankingTable">
+    <thead>
+      <tr>
+        <th>الترتيب</th>
+        <th>الاسم الكامل</th>
+        <th>الكود</th>
+        <th>الصف</th>
+        <th>المجموع الكلي</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
